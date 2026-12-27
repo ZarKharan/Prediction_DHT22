@@ -1,0 +1,34 @@
+{
+  "classes": [
+    "Nyaman",
+    "Hangat",
+    "Gerah",
+    "Panas",
+    "Kering"
+  ],
+  "left": [
+    1,
+    -1,
+    -1
+  ],
+  "right": [
+    2,
+    -1,
+    -1
+  ],
+  "feature": [
+    0,
+    -2,
+    -2
+  ],
+  "threshold": [
+    27.949999809265137,
+    -2.0,
+    -2.0
+  ],
+  "leaf_class": [
+    0,
+    1,
+    2
+  ]
+}

@@ -1,0 +1,16 @@
+# Credentials & local config
+*.env
+secrets.h
+config_local.h
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Temporary build / scratch files
+*.tmp
+*.bak
+.pio/
+build/
